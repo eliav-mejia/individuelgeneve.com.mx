@@ -1,0 +1,14 @@
+/* Lameyer · política de cookies (generada por builds/legal/politica-cookies/generar.py) */
+:root{--t:#1d1d1f;--s:#5f6368;--l:#e3e3e3;--a:#0b57d0}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--t);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.pc{max-width:880px;margin:0 auto;padding:32px 20px 64px}.pc a{color:var(--a)}
+.pc header{border-bottom:1px solid var(--l);padding-bottom:16px;margin-bottom:24px}
+.pc .volver{font-size:14px}.pc h1{font-size:30px;line-height:1.2;margin:12px 0 6px}.pc .meta{color:var(--s);font-size:14px;margin:0}
+.pc h2{font-size:21px;margin:36px 0 8px}.pc h3{font-size:17px;margin:22px 0 6px}
+.pc nav ol{padding-left:20px;margin:8px 0}.pc .idioma{font-size:14px;margin-top:8px}
+.pc .tabla{overflow-x:auto;margin:12px 0}.pc table{border-collapse:collapse;width:100%;font-size:14px;min-width:640px}
+.pc th,.pc td{border:1px solid var(--l);padding:8px 10px;text-align:left;vertical-align:top}.pc th{background:#f6f7f8}
+.pc code{font-size:13px;background:#f3f3f3;padding:1px 4px;border-radius:4px;word-break:break-word}
+.pc .nota{background:#f6f7f8;border-left:4px solid var(--a);padding:10px 14px;border-radius:6px}
+.pc hr{border:0;border-top:1px solid var(--l);margin:48px 0}
+@media print{.pc .volver,.pc nav{display:none}}

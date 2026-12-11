@@ -392,6 +392,7 @@ const FOOTER_COLUMNS = [
     { title: 'Nuestras políticas', links: [
         { href: '/pages/terminos/', label: 'Términos y condiciones' },
         { href: '/pages/privacidad/', label: 'Políticas de privacidad' },
+        { href: '/politica-de-cookies.html', label: 'Política de cookies' },
         { href: '/pages/protocolo-de-seguridad/', label: 'Protocolo de seguridad' },
         { href: '/pages/devoluciones/', label: 'Políticas de devolución' },
     ] },
